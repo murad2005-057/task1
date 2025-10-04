@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    
+   <h2>Student Registration Form</h2>
+
+    <form>
+        <label>Roll no. :</label>
+        <input type="text" name="rollno"><br>
+
+        <label>Student name :</label>
+        <input type="text" placeholder="First Name"> -
+        <input type="text" placeholder="Last Name"><br>
+
+        <label>Father's name :</label>
+        <input type="text" name="fathername"><br>
+
+        <label>Date of birth :</label>
+        <input type="text" placeholder="Day" style="width:70px;"> -
+        <input type="text" placeholder="Month" style="width:70px;"> -
+        <input type="text" placeholder="Year" style="width:70px;"> (DD-MM-YYYY)<br>
+
+        <label>Mobile no. :</label>
+        <input type="text" value="+91" style="width:50px;" readonly> -
+        <input type="text" name="mobile" style="width:180px;"><br>
+
+        <label>Email id :</label>
+        <input type="email" name="email"><br>
+
+        <label>Password :</label>
+        <input type="password" name="password"><br>
+
+        <label>Gender :</label>
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="female"> Female <br>
+
+        <label>Department :</label>
+        <input type="checkbox" name="dept" value="CSE"> CSE
+        <input type="checkbox" name="dept" value="IT"> IT
+        <input type="checkbox" name="dept" value="ECE"> ECE
+        <input type="checkbox" name="dept" value="Civil"> Civil
+        <input type="checkbox" name="dept" value="Mech"> Mech <br>
+
+        <label>Course :</label>
+        <select>
+            <option>---------------- Select Current Course's ----------------</option>
+            <option>B.Tech</option>
+            <option>M.Tech</option>
+            <option>BCA</option>
+            <option>MCA</option>
+        </select><br>
+
+        <label>Student photo :</label>
+        <input type="file" name="photo"><br>
+
+        <label>City :</label>
+        <input type="text" name="city"><br>
+
+        <label>Address :</label>
+        <textarea rows="3" cols="30"></textarea><br>
+
+        <div style="text-align:center;">
+            <input type="submit" value="Register">
+        </div>
+    </form>
+
+<a href="index.html">task1</a>
+
+
+</body>
+</html>
